@@ -9,8 +9,8 @@ This project uses classification algorithms to identify potentially risky custom
 ## 🔗 Project Links
 
 - **Live Streamlit App:** [Risk Alert Classifier](https://risk-alert-classifier-spwhzaegflu36ulcgsszca.streamlit.app/)
-- **GitHub Repository:** [Risk Alert Classifier](https://github.com/)
-- **Project Explanation Video:** [Watch Video]( )
+- **GitHub Repository:** [Risk Alert Classifier](https://github.com/ahmedbhesania1/supervised-learning-project-3)
+- **Project Explanation Video:** [Watch Video](https://drive.google.com/file/d/12s_BmbOk643os0i5aI201YXMEDwQwF7z/view?usp=sharing)
 
 ## 📌 Project Overview
 
